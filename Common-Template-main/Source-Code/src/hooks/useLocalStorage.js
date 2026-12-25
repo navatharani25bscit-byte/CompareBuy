@@ -1,3 +1,4 @@
+// Custom hook for persisting CompareBuy state in localStorage
 import { useState, useEffect } from 'react';
 
 export function useLocalStorage(key, initialValue, sanitize) {
