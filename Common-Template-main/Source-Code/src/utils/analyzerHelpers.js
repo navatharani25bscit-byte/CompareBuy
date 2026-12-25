@@ -1,3 +1,4 @@
+// Analyzer helper functions for CompareBuy
 import { CLAUSE_RULES, POSITIVE_SIGNALS } from '../data/checklistData.js';
 
 export function analyzeFinePrint(rawText) {
