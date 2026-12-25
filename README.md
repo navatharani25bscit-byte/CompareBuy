@@ -1,22 +1,28 @@
 # CompareBuy
 
 ## Project Overview
-CompareBuy is a price comparison application designed to help users compare products and find the best deals easily.
+CompareBuy is a price comparison application.
+
+## App ID
+com.comparebuy.legalawareness
 
 ## Features
-- Browse and search for products
-- Compare product details and prices
-- Clean and user-friendly interface
+- Browse products
+- Compare prices
+- Manage purchases
+
+## End Users
+- General consumers
+- Online shoppers
 
 ## Technologies Used
-- Source code located in `Source-Code/`
-- Project assets located in `assets/`
-- Mobile build files located in `apk/`
+- React
+- JavaScript
+- Vite
+- Capacitor
 
-## Setup Instructions
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/navatharani25bscit-byte/CompareBuy.git](https://github.com/navatharani25bscit-byte/CompareBuy.git)
-   ## Development Status
-- Active development and feature testing in progress.
--
+## Technical Flow
+1. User opens the app.
+2. User enters product details.
+3. App compares prices.
+4. Results are displayed.
