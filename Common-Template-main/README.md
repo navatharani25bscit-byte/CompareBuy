@@ -19,4 +19,5 @@ CompareBuy is a price comparison application designed to help users compare prod
    git clone [https://github.com/navatharani25bscit-byte/CompareBuy.git](https://github.com/navatharani25bscit-byte/CompareBuy.git)
    ## Development Status
 - Active development and feature testing in progress.
+-- Working on UI polish and product comparison checks.
 -
