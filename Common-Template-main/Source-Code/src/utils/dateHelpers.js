@@ -1,5 +1,5 @@
 ﻿// Date formatting helpers for CompareBuy
-// export function getWarrantyExpiryDate(purchaseDate, warrantyMonths) {
+ export function getWarrantyExpiryDate(purchaseDate, warrantyMonths) {
   const start = new Date(purchaseDate);
   if (Number.isNaN(start.getTime()) || !warrantyMonths || Number(warrantyMonths) <= 0) return null;
   const expiry = new Date(start);

@@ -1,4 +1,5 @@
-import { getRecordDisplayFields } from './recordsHelpers.js';
+// Record comparison helper functions for CompareBuy
+ import { getRecordDisplayFields } from './recordsHelpers.js';
 
 export function normalizeRecordForComparison(record) {
   const fields = getRecordDisplayFields(record);
