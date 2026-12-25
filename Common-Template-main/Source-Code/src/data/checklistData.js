@@ -1,3 +1,4 @@
+// Checklist data for CompareBuy
 export const SAMPLE_CLAUSES = [
   {
     id: 'risky-sub',
