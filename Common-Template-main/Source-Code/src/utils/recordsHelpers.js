@@ -1,3 +1,4 @@
+// Record management helper functions for CompareBuy
 export function getRecordDisplayFields(record) {
   const shopName = record.shopName || record.seller || '';
   const subtotal = record.totalAmount ?? record.totalPaid ?? 0;
