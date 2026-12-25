@@ -1,4 +1,5 @@
-﻿export function downloadBlob(filename, content, mimeType) {
+﻿// Export helper functions for CompareBuy
+// export function downloadBlob(filename, content, mimeType) {
   const blob = new Blob([content], { type: mimeType });
   const url = URL.createObjectURL(blob);
   const link = document.createElement('a');
