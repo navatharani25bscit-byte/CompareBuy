@@ -1,3 +1,4 @@
+// Date formatting helpers for CompareBuy
 // Comparison helper functions for CompareBuy
 export function getEffectivePrice(product) {
   return product.basePrice + product.hiddenFees + product.shippingFee;
