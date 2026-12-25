@@ -1,4 +1,5 @@
-﻿export function calculateDashboardAnalytics(records) {
+﻿// Analytics helper functions for CompareBuy
+export function calculateDashboardAnalytics(records) {
   const byShop = {};
   const byBrand = {};
   const byCategory = {};
