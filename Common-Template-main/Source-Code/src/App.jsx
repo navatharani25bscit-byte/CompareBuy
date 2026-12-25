@@ -1,3 +1,4 @@
+// Main application component for CompareBuy
 import { useState, useMemo } from 'react';
 import { PRODUCTS } from './data/productsData';
 import { LEGAL_RIGHTS_TOPICS } from './data/rightsData';
