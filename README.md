@@ -8,7 +8,9 @@ com.comparebuy.legalawareness
 
 ## Features
 - Browse products
+- Product Search
 - Compare prices
+- Product Details 
 - Manage purchases
 
 ## End Users
