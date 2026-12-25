@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CompareBuy</string>
+    <string name="title_activity_main">CompareBuy</string>
+    <string name="package_name">com.comparebuy.app</string>
+    <string name="custom_url_scheme">com.comparebuy.app</string>
+</resources>

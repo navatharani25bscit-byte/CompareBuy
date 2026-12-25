@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+*.local
+/build/
+/release/
+/apk/
+/dist.zip.zip
