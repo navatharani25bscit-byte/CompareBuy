@@ -1,3 +1,4 @@
+// Validation helper functions for CompareBuy
 export async function hashPassword(password) {
   const input = `comparebuy-v1:${password}`;
   if (globalThis.crypto?.subtle) {
